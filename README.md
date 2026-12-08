@@ -5,7 +5,8 @@ Official sunxi OpenEmbedded layer for Allwinner-based boards.
 
 This layer depends on the additional layers:
 
-* [meta-openembedded/meta-oe](http://git.openembedded.org/meta-openembedded/tree/meta-oe)
+* [meta-openembedded/meta-oe](https://git.openembedded.org/meta-openembedded/tree/meta-oe)
+* [meta-openembedded/meta-python](https://git.openembedded.org/meta-openembedded/tree/meta-python)
 * [meta-arm](https://git.yoctoproject.org/meta-arm)
 
 Tested with core-image-base.
