@@ -8,7 +8,7 @@ SRCREV = "4050e02da2dce2b74c97101f7964ecfb962f5aec"
 
 inherit allarch
 
-do_compile[noexec] = "1"
+do_compile[noexec] = True
 
 do_install() {
     # ap6212 (bluetooth firmware only, wifi firmware is provided by linux-firmware-bcm43430)
